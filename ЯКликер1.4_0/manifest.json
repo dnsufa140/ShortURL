@@ -1,0 +1,25 @@
+{
+   "action": {
+      "default_icon": {
+         "128": "icon128.png",
+         "16": "icon16.png",
+         "48": "icon48.png"
+      },
+      "default_popup": "popup.html"
+   },
+   "background": {
+      "service_worker": "background.js"
+   },
+   "description": "Простой способ сокращать ссылки и делиться ими",
+   "icons": {
+      "128": "icon128.png",
+      "16": "icon16.png",
+      "48": "icon48.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAyXWIHL8DS7Gqm1r1s74rC0WhAnYKkteoIkZirexv6YVZHmjajyehl2j/CdF3k0YVk/gv8rgYKDHa1KyWAKJ0AwBlqRCxy7uJbUK9oYdlbHcIig4nRwyELiqusYYp1jGxkNo58HwQc/jR+3rrT9ct0dnd/w4+AUfi3DGbj3QfElRz/Z/i5KXv5KbnDuRzVM8IEVHm2lRK7QQq8IQmB+LzcZdvyvXeeX835/XazkwliFY8jvyE4zoEW8ICClIdBY5MlTKCpVOS2nBK8eWe+mTzhMwmZCh98JBIvMmaNI6z5RwRkSI7I/2t8y5GTCjjKTfIpZeqX3i7qknew8rhxVMMLQIDAQAB",
+   "manifest_version": 3,
+   "name": "Я.Кликер (clck.ru) - Сокращение ссылок - Короткие URL",
+   "permissions": [ "contextMenus", "activeTab", "scripting" ],
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "1.04"
+}

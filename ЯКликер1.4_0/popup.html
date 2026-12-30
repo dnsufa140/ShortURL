@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Я.Кликер</title>
+        <link rel="stylesheet" type="text/css" href="popup.css" />
+        <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&display=swap" rel="stylesheet" />
+    </head>
+    <body>
+        <div id="main-container">
+            <div class="logo">
+                <a href="https://clck.ru" target="_blank">
+                    <div class="circle">Я</div>
+                    <span><b>Кликер</b></span>
+                </a>
+            </div>
+            <div class="mt-16" style="color: #1a2b4d99;">Помогите клиентам быстро найти вашу страницу в интернете. Благодаря короткой ссылке клиентам не придётся видеть длинные url-адреса, занимающие много места.</div>
+            <div class="input-button-container">
+                <input class="mt-16" type="text" id="urlInput" placeholder="Введите ссылку, которую нужно сократить" />
+                <button class="ml-12 mt-16" id="shortenButton">Сократить</button>
+            </div>
+            <div style="width: 100%; display: flex; justify-content: space-between;">
+                <a class="gbutton" href="https://yandex.ru/legal/clck_termsofuse/" target="_blank">Правила сервиса</a>
+                <button class="gbutton" id="insertPageUrlButton">Вставить текущую страницу</button>
+            </div>
+
+            <div id="resultContainer"></div>
+        </div>
+        <script src="popup.js"></script>
+    </body>
+</html>

@@ -1,0 +1,161 @@
+body {
+  font-family:'Open Sans',sans-serif;
+  font-size: 16px;
+  color: #2f3747;
+  background: #eff2f7;
+  width: 700px;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+a {color:#267dff;}
+a:hover {
+	color:#0065bd;
+}
+
+.mt-16 {margin-top:16px}
+.ml-12 {margin-left: 12px}
+
+.logo {
+  display: flex;
+  align-items: center; /* Выравнивание по вертикали */
+  color: #2f3747;
+}
+
+.logo img {
+  width: 48px;
+  height: 48px;
+  margin-right: 12px; /* Отступ между изображением и текстом */
+}
+
+.logo span {
+  font-size: 32px;
+  font-weight: 500;
+}
+
+.logo a {
+  color: #2f3747;
+  text-decoration: none;
+  display: flex;
+  align-items: center; /* Выравнивание по вертикали */
+}
+
+/* Контейнер для input и button */
+.input-button-container {
+  display: flex;
+  align-items: center; /* Выравнивание по вертикали */
+  justify-content: flex-start; /* Расположение элементов по горизонтали */
+}
+
+input {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 16px;
+  width: 100%;
+  border-radius: 16px;
+  padding: 16px;
+  border: 1px solid #fff;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input::placeholder {
+  color: #a3acbf; /* Задайте нужный цвет для placeholder */
+}
+
+input:focus {
+  border: 1px solid #ced4da;
+  outline: none;
+}
+
+button {
+  cursor: pointer;
+  font-family: 'Open Sans', sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  padding: 16px 20px;
+  border-radius: 16px;
+  color: #2f3747;
+  border: 1px solid #ffdd57;
+  background-color: #ffdd57;
+}
+
+button:hover {
+  background-color: #ffd21f;
+}
+
+select {
+  font-family:'Open Sans',sans-serif;
+  font-size: 16px;
+  width: 380px;
+  margin: 4px 0;
+  border-radius: 8px;
+  padding: 8px;
+}
+
+.mt {margin-top: 4px;}
+
+.result {padding: 16px; border-radius: 16px; background: #fff; margin-top: 16px;}
+.resultlink-container {
+  display: flex;
+  align-items: center; /* Выравнивание по вертикали */
+}
+.resultlink {
+  display: flex;
+  align-items: center; /* Выравнивание по вертикали */
+color: #2f3747; font-size: 20px; font-weight: 500; text-decoration: none;}
+.resultlink:hover {color:#d00;}
+.resultlink svg {
+  margin-right: 8px; /* Отступ между иконкой и текстом */
+}
+
+.copybutton {
+  margin-top: 16px;
+  cursor: pointer;
+  font-family: 'Open Sans', sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  border-radius: 16px;
+  color: #2f3747;
+  border: 1px solid #ced4da;
+  background: none;
+  padding: 10px 20px;
+}
+
+.copybutton:hover {
+  background: none;
+}
+
+.gbutton {
+  text-align: right; /* Убираем, это не нужно для кнопки */
+  margin-top: 12px;
+  background: none;
+  border: 0;
+  padding: 0;
+  color: #1a2b4d99;
+  text-decoration: none;
+}
+
+.gbutton:hover {
+  background: none;
+  border: 0;
+  padding: 0;
+  color: #2f3747;
+}
+
+.circle {
+  width: 48px;
+  height: 48px;
+  background-color: #fc3f1d;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  font-size: 32px;
+  font-weight: bold;
+  font-family: 'Open Sans', sans-serif;
+  margin-right: 16px;
+}
+
+.btns {width: 166px;}
+.flexy {display: flex; flex-direction: row; justify-content: space-between;}
