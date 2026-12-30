@@ -1,0 +1,185 @@
+{
+   "accessTokenPlaceholder": {
+      "message": "Токен доступа"
+   },
+   "analyticsLink": {
+      "message": "Статистика"
+   },
+   "analyticsNaTinyurl": {
+      "message": "Статистика недоступна для TinyURL"
+   },
+   "apiTokenPlaceholder": {
+      "message": "Токен API"
+   },
+   "appDesc": {
+      "message": "Быстро создавайте и делитесь короткими URL с возможностью генерировать QR-коды."
+   },
+   "appName": {
+      "message": "Сокращатель URL"
+   },
+   "autoCopyDesc": {
+      "message": "Сократить и скопировать URL текущей страницы сразу после нажатия на значок."
+   },
+   "autoCopyTitle": {
+      "message": "Автокопирование при открытии"
+   },
+   "autoQrDesc": {
+      "message": "Автоматически создавать QR-код сразу после сокращения URL."
+   },
+   "autoQrTitle": {
+      "message": "Автоматически создавать QR-код"
+   },
+   "changeShortcuts": {
+      "message": "Изменить сочетания клавиш"
+   },
+   "changesSaved": {
+      "message": "Изменения успешно сохранены"
+   },
+   "colAnalytics": {
+      "message": "Статистика"
+   },
+   "colOriginal": {
+      "message": "Исходный URL"
+   },
+   "colShort": {
+      "message": "Короткий URL"
+   },
+   "contextMenuDesc": {
+      "message": "Показывать параметры контекстного меню по правому клику для сокращения ссылок, страниц и изображений."
+   },
+   "contextMenuTitle": {
+      "message": "Параметры контекстного меню"
+   },
+   "copied": {
+      "message": "Скопировано в буфер обмена"
+   },
+   "copyTitle": {
+      "message": "Копировать короткий URL"
+   },
+   "deleteHistory": {
+      "message": "Удалить историю"
+   },
+   "errAddKey": {
+      "message": "Добавьте ключ API на странице настроек"
+   },
+   "errCheckToken": {
+      "message": "Проверьте правильность токена доступа на странице параметров"
+   },
+   "errConfigKey": {
+      "message": "Настройте ключ доступа на странице настроек"
+   },
+   "errInvalidUrl": {
+      "message": "Введите действительный URL"
+   },
+   "exportCsv": {
+      "message": "Экспорт в CSV"
+   },
+   "hideInputDesc": {
+      "message": "Скрыть поле длинного URL во всплывающем окне."
+   },
+   "hideInputTitle": {
+      "message": "Скрыть поле ввода"
+   },
+   "historyBtn": {
+      "message": "История"
+   },
+   "historyDataDesc": {
+      "message": "Безвозвратно удалить все короткие ссылки, сохранённые на этом устройстве."
+   },
+   "historyDataTitle": {
+      "message": "История коротких URL"
+   },
+   "historyRemoved": {
+      "message": "История удалена."
+   },
+   "historySub": {
+      "message": "Ваши сокращённые ссылки"
+   },
+   "historyTitle": {
+      "message": "История"
+   },
+   "howToAccessToken": {
+      "message": "Как получить токен доступа"
+   },
+   "howToApiKey": {
+      "message": "Как получить ключ API"
+   },
+   "keyboardShortcutsDesc": {
+      "message": "Настройте сочетание клавиш для открытия расширения."
+   },
+   "keyboardShortcutsTitle": {
+      "message": "Сочетания клавиш"
+   },
+   "longUrlLabel": {
+      "message": "Длинный URL"
+   },
+   "nightModeDesc": {
+      "message": "Использовать тёмную тему во всплывающем окне и настройках."
+   },
+   "nightModeTitle": {
+      "message": "Ночной режим"
+   },
+   "noData": {
+      "message": "Нет доступных данных"
+   },
+   "optionsSaved": {
+      "message": "Настройки сохранены."
+   },
+   "prefsTitle": {
+      "message": "Параметры"
+   },
+   "qrCodeBtn": {
+      "message": "QR-код"
+   },
+   "rateUs": {
+      "message": "Нравится? Оцените нас"
+   },
+   "reviewTitle": {
+      "message": "Оставить отзыв"
+   },
+   "saveChanges": {
+      "message": "Сохранить изменения"
+   },
+   "saveToken": {
+      "message": "Сохранить токен"
+   },
+   "savedLabel": {
+      "message": "Сохранено"
+   },
+   "serviceSectionSub": {
+      "message": "Выберите, какой сервис создаёт ваши короткие ссылки."
+   },
+   "serviceSectionTitle": {
+      "message": "Сервис сокращения URL"
+   },
+   "settingsTitle": {
+      "message": "Настройки"
+   },
+   "shortUrlLabel": {
+      "message": "Короткий URL"
+   },
+   "shortUrlPlaceholder": {
+      "message": "Ваша короткая ссылка появится здесь"
+   },
+   "shortcutsDataTitle": {
+      "message": "Ярлыки и данные"
+   },
+   "shortenBtn": {
+      "message": "Сократить и копировать"
+   },
+   "shortening": {
+      "message": "Сокращение..."
+   },
+   "tagOptional": {
+      "message": "Необязательно"
+   },
+   "tagPopular": {
+      "message": "Популярное"
+   },
+   "tinyurlOptionalNote": {
+      "message": "API-токен не обязателен. Если он не указан, будет использоваться бесплатный сервис сокращения."
+   },
+   "visitSite": {
+      "message": "Перейти на сайт"
+   }
+}

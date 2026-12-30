@@ -1,0 +1,33 @@
+{
+   "action": {
+      "default_icon": "icon128.png",
+      "default_popup": "popup.html"
+   },
+   "background": {
+      "service_worker": "bg.js"
+   },
+   "commands": {
+      "_execute_action": {
+         "suggested_key": {
+            "default": "Ctrl+Shift+L",
+            "mac": "Command+Shift+L"
+         }
+      }
+   },
+   "default_locale": "en",
+   "description": "__MSG_appDesc__",
+   "host_permissions": [ "https://tinyurl.com/*" ],
+   "icons": {
+      "128": "icon128.png",
+      "16": "icon.png",
+      "48": "icon48.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA2bzUtrXsd+3ZlofG6pPcoCWykJ2UwqR2dD3IinIZ0gOXPAlHDvFlfE779RdI9ne2JeaGQIUtFMVu7wWD8EfRLwFALzLX3DMoIInh4cVaPhA+QvLBFzgI9URbqwYlriM+SM9QeDmYdozBAtnM2mtUtDTnvLH0iBDIW6euF54EYwqaJTuOpHID7xbp0yKRp4S38SkN/9NEUpH6Hu3EdBjQHLt99fmLW9VUYiBnRBXRYLpLgC7Jx4YFP2EHBKtkK6zg+dNbGA8DFPK97Cm2wQRISxD+nWZJW/+kLWm5AfxSs+MeiRjmMQ8jPLJKfNKnPCPZXmVq8KxnACs03U78A6olKQIDAQAB",
+   "manifest_version": 3,
+   "name": "__MSG_appName__",
+   "optional_host_permissions": [ "https://api.tinyurl.com/*" ],
+   "options_page": "options.html",
+   "permissions": [ "contextMenus", "activeTab", "storage", "scripting" ],
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "15.0.0"
+}

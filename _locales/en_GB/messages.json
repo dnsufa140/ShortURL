@@ -1,0 +1,185 @@
+{
+   "accessTokenPlaceholder": {
+      "message": "Access token"
+   },
+   "analyticsLink": {
+      "message": "Analytics"
+   },
+   "analyticsNaTinyurl": {
+      "message": "Analytics not available for TinyURL"
+   },
+   "apiTokenPlaceholder": {
+      "message": "API token"
+   },
+   "appDesc": {
+      "message": "Quickly create and share short URLs with the added option to generate QR codes for them."
+   },
+   "appName": {
+      "message": "URL Shortener"
+   },
+   "autoCopyDesc": {
+      "message": "Shorten and copy the current page URL as soon as the extension icon is clicked."
+   },
+   "autoCopyTitle": {
+      "message": "Auto-copy on open"
+   },
+   "autoQrDesc": {
+      "message": "Create a QR code automatically as soon as a URL is shortened."
+   },
+   "autoQrTitle": {
+      "message": "Auto-generate QR code"
+   },
+   "changeShortcuts": {
+      "message": "Change shortcuts"
+   },
+   "changesSaved": {
+      "message": "Changes saved successfully"
+   },
+   "colAnalytics": {
+      "message": "Analytics"
+   },
+   "colOriginal": {
+      "message": "Original URL"
+   },
+   "colShort": {
+      "message": "Short URL"
+   },
+   "contextMenuDesc": {
+      "message": "Show right-click context menu options to shorten links, pages, and images."
+   },
+   "contextMenuTitle": {
+      "message": "Context menu options"
+   },
+   "copied": {
+      "message": "Copied to clipboard"
+   },
+   "copyTitle": {
+      "message": "Copy short URL"
+   },
+   "deleteHistory": {
+      "message": "Delete history"
+   },
+   "errAddKey": {
+      "message": "Add an API key in the settings page"
+   },
+   "errCheckToken": {
+      "message": "Check that the access token is correct in the options page"
+   },
+   "errConfigKey": {
+      "message": "Please configure the access key in the settings page"
+   },
+   "errInvalidUrl": {
+      "message": "Please enter a valid URL"
+   },
+   "exportCsv": {
+      "message": "Export CSV"
+   },
+   "hideInputDesc": {
+      "message": "Hide the Long URL input in the popup."
+   },
+   "hideInputTitle": {
+      "message": "Hide input field"
+   },
+   "historyBtn": {
+      "message": "History"
+   },
+   "historyDataDesc": {
+      "message": "Permanently delete every short link saved on this device."
+   },
+   "historyDataTitle": {
+      "message": "Shortened URL history"
+   },
+   "historyRemoved": {
+      "message": "History removed."
+   },
+   "historySub": {
+      "message": "Your shortened links"
+   },
+   "historyTitle": {
+      "message": "History"
+   },
+   "howToAccessToken": {
+      "message": "How to get an access token"
+   },
+   "howToApiKey": {
+      "message": "How to get an API key"
+   },
+   "keyboardShortcutsDesc": {
+      "message": "Customise the shortcut used to open the extension."
+   },
+   "keyboardShortcutsTitle": {
+      "message": "Keyboard shortcuts"
+   },
+   "longUrlLabel": {
+      "message": "Long URL"
+   },
+   "nightModeDesc": {
+      "message": "Use a dark theme across the popup and settings."
+   },
+   "nightModeTitle": {
+      "message": "Night mode"
+   },
+   "noData": {
+      "message": "No data available"
+   },
+   "optionsSaved": {
+      "message": "Options saved."
+   },
+   "prefsTitle": {
+      "message": "Preferences"
+   },
+   "qrCodeBtn": {
+      "message": "QR Code"
+   },
+   "rateUs": {
+      "message": "Enjoying it? Rate us"
+   },
+   "reviewTitle": {
+      "message": "Leave a review"
+   },
+   "saveChanges": {
+      "message": "Save Changes"
+   },
+   "saveToken": {
+      "message": "Save token"
+   },
+   "savedLabel": {
+      "message": "Saved"
+   },
+   "serviceSectionSub": {
+      "message": "Choose which service is used to generate your short links."
+   },
+   "serviceSectionTitle": {
+      "message": "URL shortener service"
+   },
+   "settingsTitle": {
+      "message": "Settings"
+   },
+   "shortUrlLabel": {
+      "message": "Short URL"
+   },
+   "shortUrlPlaceholder": {
+      "message": "Your short link will appear here"
+   },
+   "shortcutsDataTitle": {
+      "message": "Shortcuts & data"
+   },
+   "shortenBtn": {
+      "message": "Shorten & Copy"
+   },
+   "shortening": {
+      "message": "Shortening..."
+   },
+   "tagOptional": {
+      "message": "Optional"
+   },
+   "tagPopular": {
+      "message": "Popular"
+   },
+   "tinyurlOptionalNote": {
+      "message": "An API token is optional. If not provided, the free shortening service will be used."
+   },
+   "visitSite": {
+      "message": "Visit site"
+   }
+}
